@@ -1,0 +1,7 @@
+.vagrant/
+*.box
+*.log
+*.vdi
+*.vmdk
+*.qcow2
+*.iso
